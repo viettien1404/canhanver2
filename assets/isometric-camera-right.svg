@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg id="svg-camera" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="100%" height="100%">
+              <defs>
+                <!-- Gradients cho thân máy -->
+                <linearGradient id="camTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F8FAFC"/>
+                  <stop offset="100%" stop-color="#E2E8F0"/>
+                </linearGradient>
+                <linearGradient id="camLeftGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#334155"/>
+                  <stop offset="100%" stop-color="#1E293B"/>
+                </linearGradient>
+                <linearGradient id="camRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#475569"/>
+                  <stop offset="100%" stop-color="#0F172A"/>
+                </linearGradient>
+                <linearGradient id="camAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6366F1"/>
+                  <stop offset="100%" stop-color="#4338CA"/>
+                </linearGradient>
+                <!-- Gradients cho ống kính -->
+                <linearGradient id="lensBarrelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#64748B"/>
+                  <stop offset="45%" stop-color="#1E293B"/>
+                  <stop offset="100%" stop-color="#090D16"/>
+                </linearGradient>
+                <linearGradient id="lensRingBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38BDF8"/>
+                  <stop offset="100%" stop-color="#0284C7"/>
+                </linearGradient>
+                <radialGradient id="lensGlassGrad" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9"/>
+                  <stop offset="35%" stop-color="#312E81"/>
+                  <stop offset="75%" stop-color="#0F172A"/>
+                  <stop offset="100%" stop-color="#020617"/>
+                </radialGradient>
+                <radialGradient id="floorShadowCam" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#0F172A" stop-opacity="0.24"/>
+                  <stop offset="70%" stop-color="#0F172A" stop-opacity="0.08"/>
+                  <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Bóng đổ mềm dưới sàn (hướng về phải theo ống kính) -->
+              <ellipse cx="212" cy="272" rx="135" ry="62" transform="rotate(12 212 272)" fill="url(#floorShadowCam)"/>
+
+              <!-- Dây đeo móc bên trái -->
+              <path d="M98 158 C82 152, 74 166, 86 178 C92 184, 98 182, 102 178" fill="none" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="101" cy="164" r="5" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+
+              <!-- THÂN MÁY ẢNH CHÍNH (Isometric Box hướng mặt chính sang dưới-phải) -->
+              <!-- Mặt bên trái (Tối hơn - chiều sâu thân máy) -->
+              <polygon points="100,145 148,117 148,215 100,243" fill="url(#camLeftGrad)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+              <!-- Phần bọc da sần mặt trái -->
+              <polygon points="105,165 143,143 143,205 105,227" fill="#0F172A" opacity="0.55"/>
+
+              <!-- Mặt trước (Hướng về dưới-phải) -->
+              <polygon points="148,117 284,195 284,293 148,215" fill="url(#camRightGrad)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+              
+              <!-- Dải da bọc thân máy mặt trước -->
+              <polygon points="148,144 284,222 284,274 148,196" fill="#0F172A" opacity="0.65"/>
+              <!-- Đường viền chỉ bạc tinh tế -->
+              <line x1="148" y1="144" x2="284" y2="222" stroke="#94A3B8" stroke-width="1.5" opacity="0.6"/>
+              <line x1="148" y1="196" x2="284" y2="274" stroke="#94A3B8" stroke-width="1.5" opacity="0.6"/>
+
+              <!-- Báng cầm tay (Grip) nhô ra phía bên phải -->
+              <polygon points="256,179 286,196 286,294 256,277" fill="#1E293B" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+              <polygon points="262,192 280,202 280,282 262,272" fill="#090D16"/>
+              <!-- Dải nhấn màu Indigo trên báng cầm -->
+              <line x1="258" y1="192" x2="258" y2="272" stroke="#6366F1" stroke-width="3" stroke-linecap="round"/>
+
+              <!-- Mặt trên của thân máy (Sáng nhất) -->
+              <polygon points="100,145 236,223 284,195 148,117" fill="url(#camTopGrad)" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+
+              <!-- GÙ KÍNH NGẮM (PENTAPRISM / VIEWFINDER) Ở ĐỈNH -->
+              <!-- Mặt trái gù -->
+              <polygon points="154,112 184,95 184,126 154,143" fill="#334155" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+              <!-- Mặt trước gù -->
+              <polygon points="184,95 232,123 232,154 184,126" fill="#475569" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+              <!-- Mặt đỉnh gù -->
+              <polygon points="154,112 202,140 232,123 184,95" fill="#F8FAFC" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+              <!-- Đèn Flash tích hợp mặt trước gù -->
+              <polygon points="196,110 220,124 220,137 196,123" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+              <line x1="201" y1="115" x2="215" y2="123" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+
+              <!-- Hot-shoe gắn đèn rời trên đỉnh gù -->
+              <polygon points="178,112 194,121 206,114 190,105" fill="#94A3B8" stroke="#334155" stroke-width="1"/>
+
+              <!-- NÚT BẤM CHỤP & BÁNH XE XOAY (DIALS) -->
+              <!-- Bánh xe chế độ bên trái -->
+              <ellipse cx="144" cy="134" rx="14" ry="8" fill="#1E293B" stroke="#0F172A" stroke-width="1.2"/>
+              <ellipse cx="144" cy="130" rx="14" ry="8" fill="#CBD5E1" stroke="#334155" stroke-width="1.2"/>
+              
+              <!-- Nút chụp (Shutter Button) bên phải -->
+              <ellipse cx="254" cy="196" rx="13" ry="7.5" fill="#334155"/>
+              <ellipse cx="254" cy="191" rx="10" ry="6" fill="url(#camAccentGrad)" stroke="#312E81" stroke-width="1.2"/>
+              <ellipse cx="252" cy="189.5" rx="4" ry="2.2" fill="#A5B4FC" opacity="0.7"/>
+
+              <!-- Đèn báo tự hẹn giờ mặt trước -->
+              <circle cx="164" cy="158" r="4" fill="#F43F5E" stroke="#881337" stroke-width="1"/>
+              <circle cx="163" cy="157" r="1.5" fill="#FFE4E6"/>
+
+              <!-- CỤM ỐNG KÍNH TELE/PRIME HƯỚNG SANG DƯỚI-PHẢI -->
+              <!-- Đế ngàm ống kính (Lens Mount) -->
+              <g transform="translate(216, 212) rotate(30)">
+                <!-- Vòng ngàm bạc -->
+                <ellipse cx="0" cy="0" rx="44" ry="52" fill="#CBD5E1" stroke="#334155" stroke-width="1.5"/>
+                
+                <!-- Thân ống kính trụ 3D kéo dài sang phải -->
+                <path d="M 0,-52 L 54,-52 A 44,52 0 0,1 54,52 L 0,52 A 44,52 0 0,1 0,-52 Z" fill="url(#lensBarrelGrad)" stroke="#090D16" stroke-width="1.5"/>
+                
+                <!-- Vòng lấy nét có khía (Focus Ring) -->
+                <path d="M 14,-51 L 34,-51 A 44,52 0 0,1 34,51 L 14,51 A 44,52 0 0,1 14,-51 Z" fill="#0F172A" opacity="0.75"/>
+                <!-- Các vạch khía trên vòng xoay -->
+                <line x1="17" y1="-35" x2="31" y2="-35" stroke="#475569" stroke-width="2"/>
+                <line x1="17" y1="-20" x2="31" y2="-20" stroke="#475569" stroke-width="2"/>
+                <line x1="17" y1="-5" x2="31" y2="-5" stroke="#475569" stroke-width="2"/>
+                <line x1="17" y1="10" x2="31" y2="10" stroke="#475569" stroke-width="2"/>
+                <line x1="17" y1="25" x2="31" y2="25" stroke="#475569" stroke-width="2"/>
+                <line x1="17" y1="40" x2="31" y2="40" stroke="#475569" stroke-width="2"/>
+
+                <!-- Vòng viền xanh đặc trưng ống kính cao cấp -->
+                <path d="M 42,-51.5 L 47,-51.5 A 44,52 0 0,1 47,51.5 L 42,51.5 A 44,52 0 0,1 42,-51.5 Z" fill="url(#lensRingBlue)"/>
+
+                <!-- Mặt vành trước của ống kính -->
+                <ellipse cx="54" cy="0" rx="44" ry="52" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+                <ellipse cx="54" cy="0" rx="37" ry="44" fill="#090D16" stroke="#334155" stroke-width="1.5"/>
+                
+                <!-- Thấu kính thủy tinh đa lớp phản chiếu -->
+                <ellipse cx="55" cy="0" rx="31" ry="37" fill="url(#lensGlassGrad)"/>
+                
+                <!-- Vòng khẩu độ bên trong -->
+                <ellipse cx="56" cy="0" rx="20" ry="24" fill="none" stroke="#38BDF8" stroke-width="1" opacity="0.45"/>
+                <ellipse cx="57" cy="0" rx="11" ry="13" fill="#020617" stroke="#6366F1" stroke-width="1" opacity="0.8"/>
+
+                <!-- Điểm phản sáng (Lens Flare / Glare) -->
+                <ellipse cx="44" cy="-16" rx="7" ry="11" transform="rotate(-15 44 -16)" fill="#FFFFFF" opacity="0.65"/>
+                <circle cx="66" cy="14" r="3.5" fill="#38BDF8" opacity="0.6"/>
+              </g>
+            </svg>

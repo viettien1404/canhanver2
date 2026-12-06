@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="100%" height="100%">
+              <defs>
+                <linearGradient id="cbSilverTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF"/>
+                  <stop offset="65%" stop-color="#F1F5F9"/>
+                  <stop offset="100%" stop-color="#E2E8F0"/>
+                </linearGradient>
+                <linearGradient id="cbSilverSide" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#CBD5E1"/>
+                  <stop offset="100%" stop-color="#94A3B8"/>
+                </linearGradient>
+                <linearGradient id="cbNavyTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#334155"/>
+                  <stop offset="100%" stop-color="#1E293B"/>
+                </linearGradient>
+                <linearGradient id="cbNavySide" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#1E293B"/>
+                  <stop offset="100%" stop-color="#0F172A"/>
+                </linearGradient>
+                <linearGradient id="cbCrimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F43F5E"/>
+                  <stop offset="100%" stop-color="#E11D48"/>
+                </linearGradient>
+                <linearGradient id="cbCyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38BDF8"/>
+                  <stop offset="100%" stop-color="#06B6D4"/>
+                </linearGradient>
+                <radialGradient id="cbFloorShadow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#0F172A" stop-opacity="0.16"/>
+                  <stop offset="70%" stop-color="#0F172A" stop-opacity="0.06"/>
+                  <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Bóng đổ mềm elip dưới nền -->
+              <ellipse cx="204" cy="282" rx="138" ry="54" transform="rotate(-6 204 282)" fill="url(#cbFloorShadow)"/>
+
+              <!-- BONG BÓNG HỘI THOẠI PHỤ (PHÍA SAU BÊN PHẢI - NAVY SLATE + CYAN) -->
+              <g>
+                <!-- Cạnh dày 3D -->
+                <path d="M 192,148 L 192,162 L 220,178 L 228,196 L 242,188 L 318,144 C 324,140 326,135 326,129 L 326,115 Z" fill="url(#cbNavySide)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Mặt trên bong bóng phụ -->
+                <path d="M 212,84 C 222,78 236,78 246,84 L 318,125 C 328,131 328,140 318,146 L 242,190 L 228,198 L 220,178 L 192,162 C 182,156 182,147 192,141 Z" fill="url(#cbNavyTop)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Đường viền chỉ Electric Cyan (#38BDF8) -->
+                <path d="M 216,94 C 223,90 233,90 240,94 L 304,131 C 310,134 310,139 304,143 L 236,182" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+                <!-- Điểm nhấn vàng cam (#F59E0B) ở góc phải -->
+                <polygon points="292,148 310,137.5 310,147.5 292,158" fill="#F59E0B" stroke="#0F172A" stroke-width="1.3" stroke-linejoin="round"/>
+              </g>
+
+              <!-- BONG BÓNG HỘI THOẠI CHÍNH (PHÍA TRƯỚC BÊN TRÁI - COOL SILVER + CRIMSON) -->
+              <g>
+                <!-- Cạnh dày 3D màu bạc xám -->
+                <path d="M 74,176 L 74,194 C 74,200 78,205 84,209 L 138,240 L 132,264 L 160,253 L 214,222 C 220,218 222,213 222,207 L 222,189 Z" fill="url(#cbSilverSide)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Đuôi bong bóng chính nổi khối -->
+                <polygon points="138,240 132,264 160,253 158,244" fill="#94A3B8" stroke="#0F172A" stroke-width="1.4" stroke-linejoin="round"/>
+                <!-- Mặt trên màu trắng bạc sáng -->
+                <path d="M 102,130 C 112,124 126,124 136,130 L 214,175 C 224,181 224,191 214,197 L 158,229 L 132,264 L 138,228 L 84,197 C 74,191 74,181 84,175 Z" fill="url(#cbSilverTop)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+
+                <!-- Dải trang trí Cyan chạy ngang mặt trên -->
+                <polygon points="116,136 128,129 204,173 192,180" fill="url(#cbCyanGrad)" stroke="#0F172A" stroke-width="1.2" stroke-linejoin="round"/>
+
+                <!-- 3 DẤU CHẤM HỘI THOẠI NỔI KHỐI 3D MÀU ĐỎ HỒNG CRIMSON (#F43F5E) -->
+                <!-- Chấm 1 -->
+                <ellipse cx="118" cy="176" rx="8.5" ry="5.5" fill="#BE123C" stroke="#0F172A" stroke-width="1.2"/>
+                <ellipse cx="118" cy="172.5" rx="8.5" ry="5.5" fill="url(#cbCrimsonGrad)" stroke="#0F172A" stroke-width="1.3"/>
+                <ellipse cx="116.5" cy="171" rx="3" ry="1.8" fill="#FFFFFF" opacity="0.7"/>
+
+                <!-- Chấm 2 -->
+                <ellipse cx="144" cy="191" rx="8.5" ry="5.5" fill="#BE123C" stroke="#0F172A" stroke-width="1.2"/>
+                <ellipse cx="144" cy="187.5" rx="8.5" ry="5.5" fill="url(#cbCrimsonGrad)" stroke="#0F172A" stroke-width="1.3"/>
+                <ellipse cx="142.5" cy="186" rx="3" ry="1.8" fill="#FFFFFF" opacity="0.7"/>
+
+                <!-- Chấm 3 -->
+                <ellipse cx="170" cy="206" rx="8.5" ry="5.5" fill="#BE123C" stroke="#0F172A" stroke-width="1.2"/>
+                <ellipse cx="170" cy="202.5" rx="8.5" ry="5.5" fill="url(#cbCrimsonGrad)" stroke="#0F172A" stroke-width="1.3"/>
+                <ellipse cx="168.5" cy="201" rx="3" ry="1.8" fill="#FFFFFF" opacity="0.7"/>
+              </g>
+            </svg>

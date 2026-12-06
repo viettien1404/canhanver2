@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+              <defs>
+                <linearGradient id="fbBoxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#3B82F6"/>
+                  <stop offset="100%" stop-color="#1D4ED8"/>
+                </linearGradient>
+              </defs>
+              <!-- Nền nổi khối 3D nhẹ -->
+              <rect x="14" y="18" width="100" height="100" rx="24" fill="#1E3A8A"/>
+              <rect x="14" y="12" width="100" height="100" rx="24" fill="url(#fbBoxGrad)"/>
+              <!-- Chữ f đặc trưng -->
+              <path d="M77 112 V72 H90.5 L92.5 56.5 H77 V46.6 C77 42.1 78.3 39 84.8 39 H93 V25.1 C91.6 24.9 86.7 24.5 81 24.5 C69.1 24.5 61 31.8 61 45.1 V56.5 H47.5 V72 H61 V112 Z" fill="#FFFFFF"/>
+            </svg>

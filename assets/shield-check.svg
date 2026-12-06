@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="100%" height="100%">
+              <defs>
+                <linearGradient id="scSilverTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF"/>
+                  <stop offset="65%" stop-color="#F1F5F9"/>
+                  <stop offset="100%" stop-color="#E2E8F0"/>
+                </linearGradient>
+                <linearGradient id="scNavySide" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#334155"/>
+                  <stop offset="55%" stop-color="#1E293B"/>
+                  <stop offset="100%" stop-color="#0F172A"/>
+                </linearGradient>
+                <linearGradient id="scCrimsonTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F43F5E"/>
+                  <stop offset="100%" stop-color="#E11D48"/>
+                </linearGradient>
+                <linearGradient id="scCrimsonSide" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#BE123C"/>
+                  <stop offset="100%" stop-color="#9F1239"/>
+                </linearGradient>
+                <radialGradient id="scFloorShadow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#0F172A" stop-opacity="0.16"/>
+                  <stop offset="70%" stop-color="#0F172A" stop-opacity="0.06"/>
+                  <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Bóng đổ mềm elip dưới nền -->
+              <ellipse cx="204" cy="284" rx="134" ry="52" transform="rotate(-6 204 284)" fill="url(#scFloorShadow)"/>
+
+              <!-- CẠNH DÀY 3D MÀU NAVY SLATE CỦA KHIÊN BẢO VỆ -->
+              <path d="M 108,118 L 108,132 C 108,188 148,236 202,262 C 256,236 296,188 296,132 L 296,118 Z" fill="url(#scNavySide)" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round"/>
+
+              <!-- Viền chỉ Electric Cyan (#38BDF8) chạy dọc thân khiên -->
+              <path d="M 108,125 C 108,181 148,229 202,255 C 256,229 296,181 296,125" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+
+              <!-- Điểm nhấn vàng cam (#F59E0B) ở góc dưới phải -->
+              <polygon points="264,202 282,191.5 282,202.5 264,213" fill="#F59E0B" stroke="#0F172A" stroke-width="1.4" stroke-linejoin="round"/>
+
+              <!-- MẶT KHIÊN CHÍNH MÀU COOL SILVER (#FFFFFF -> #E2E8F0) -->
+              <path d="M 108,118 C 142,102 176,86 202,74 C 228,86 262,102 296,118 C 296,174 256,222 202,248 C 148,222 108,174 108,118 Z" fill="url(#scSilverTop)" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round"/>
+
+              <!-- Viền chỉ bạc trang trí bên trong mặt khiên -->
+              <path d="M 122,126 C 150,113 179,99 202,89 C 225,99 254,113 282,126 C 282,172 248,212 202,233 C 156,212 122,172 122,126 Z" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+              <!-- Bóng đổ dấu tích lên mặt khiên -->
+              <path d="M 162,166 L 192,184 L 246,144" fill="none" stroke="#0F172A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.12"/>
+
+              <!-- DẤU TÍCH CHỨNG NHẬN ĐÁNG TIN CẬY NỔI KHỐI 3D MÀU CRIMSON RED -->
+              <g>
+                <!-- Cạnh dày 3D đỏ trầm -->
+                <path d="M 154,158 L 154,167 L 188,187 C 192,189 196,189 200,186 L 252,148 L 252,139 L 194,174 Z" fill="url(#scCrimsonSide)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Mặt trên đỏ hồng rực rỡ -->
+                <path d="M 156,152 C 160,149 166,149 170,152 L 193,166 L 236,134 C 240,131 246,131 250,134 C 254,137 254,142 250,145 L 199,182 C 195,185 190,185 186,182 L 156,163 C 152,160 152,155 156,152 Z" fill="url(#scCrimsonTop)" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- Phản quang trắng dọc dấu tích -->
+                <path d="M 162,155 L 192,174 L 243,137" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+              </g>
+            </svg>

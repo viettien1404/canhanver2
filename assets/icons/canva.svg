@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+              <defs>
+                <linearGradient id="canvaCircleGrad" x1="10%" y1="10%" x2="90%" y2="90%">
+                  <stop offset="0%" stop-color="#00C4CC"/>
+                  <stop offset="55%" stop-color="#5A32FA"/>
+                  <stop offset="100%" stop-color="#7D2AE8"/>
+                </linearGradient>
+                <linearGradient id="canvaArcAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#67E8F9"/>
+                  <stop offset="100%" stop-color="#38BDF8"/>
+                </linearGradient>
+              </defs>
+              <circle cx="64" cy="64" r="52" fill="url(#canvaCircleGrad)"/>
+              <circle cx="44" cy="36" r="18" fill="#22D3EE" opacity="0.28"/>
+              <!-- Chữ C cách điệu mềm mại màu trắng -->
+              <path d="M84 44.5 C78.5 39.5 71.2 37 63.5 37 C47.5 37 36 48.5 36 64 C36 79.5 47.5 91 63.5 91 C71.5 91 79 88.2 84.5 83" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+              <!-- Điểm nhấn nét sáng mềm mại -->
+              <path d="M77 41.5 C72.5 38.5 68 37 63.5 37" fill="none" stroke="url(#canvaArcAccent)" stroke-width="11" stroke-linecap="round"/>
+              <circle cx="84.5" cy="83" r="5.5" fill="#F43F5E"/>
+            </svg>

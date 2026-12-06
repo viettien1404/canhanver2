@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+              <!-- Tam giác 3 cạnh xanh lá / vàng / xanh dương đặc trưng -->
+              <!-- Cạnh chéo xanh lá -->
+              <polygon points="46,24 82,24 114,79 78,79" fill="#0FA958"/>
+              <!-- Cạnh đáy ngang xanh dương -->
+              <polygon points="32,104 96,104 114,79 50,79" fill="#2684FC"/>
+              <!-- Cạnh chéo trái vàng -->
+              <polygon points="46,24 14,79 32,104 64,49" fill="#FFBA00"/>
+            </svg>
