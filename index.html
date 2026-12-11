@@ -65,7 +65,7 @@
     <link rel="stylesheet" href="css/responsive.css" />
 
     <!-- Favicon -->
-    <link rel="icon" href="./assets/rocket-icon.ico" />
+    <link rel="icon" href="./assets/viet_tien_logo.svg" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -643,6 +643,7 @@
         </div>
       </div>
     </section>
+    <!-- AI -->
 
     <!--------------------------------- 
       Footer
@@ -709,6 +710,53 @@
             </div>
           </li>
         </ul>
+      </div>
+
+      <!-- AI -->
+
+      <!---------------------------------
+  AI Fashion Assistant (Floating)
+----------------------------------->
+      <div class="ai-assistant-wrapper">
+        <!-- Khung chat (mặc định ẩn) -->
+        <div class="ai-chat" id="ai-chat">
+          <div class="ai-chat__header">
+            <div class="ai-chat__title">
+              <span>👗</span>
+              <h4>Trợ Lý Thời Trang</h4>
+            </div>
+            <button class="ai-chat__close" id="ai-chat-close" aria-label="Đóng">
+              ✕
+            </button>
+          </div>
+
+          <div class="ai-chat__body" id="ai-chat-body">
+            <div class="ai-msg ai-msg--bot">
+              Xin chào! Mình là trợ lý thời trang AI. Bạn cần tư vấn gì hôm nay?
+              <br /><br />
+              <em
+                >Ví dụ: "Phối đồ đi chơi với áo thun trắng", "Gợi ý giày cho
+                quần jeans", ...</em
+              >
+            </div>
+          </div>
+
+          <form class="ai-chat__form" id="ai-chat-form">
+            <input
+              type="text"
+              id="ai-chat-input"
+              placeholder="Nhập câu hỏi..."
+              autocomplete="off"
+            />
+            <button type="submit" aria-label="Gửi">➤</button>
+          </form>
+        </div>
+
+        <!-- Nút tròn nổi -->
+        <button class="ai-fab" id="ai-fab" aria-label="Mở trợ lý AI">
+          <span class="ai-fab__icon">💬</span>
+          <span class="ai-fab__badge" id="ai-fab-badge">AI</span>
+        </button>
       </div>
 
       <!-- Nút bấm mở playlist (Nút tròn nổi) -->
@@ -800,6 +848,110 @@
         playPauseBtn.innerHTML = "▶";
         toggleBtn.classList.remove("is-playing");
       });
+
+      // AI
+
+      /* =========================================
+   AI Fashion Assistant (Gemini) - FIXED
+   ========================================= */
+      (function () {
+        // ⚠️ CHỈ DÙNG ĐỂ TEST LOCAL. Khi deploy phải dùng backend proxy.
+        const GEMINI_API_KEY = "API_KEY_CUA_BAN";
+        const MODEL = "gemini-3.1-flash-lite"; // đổi model nếu cần
+        const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+
+        const fab = document.getElementById("ai-fab");
+        const chat = document.getElementById("ai-chat");
+        const closeBtn = document.getElementById("ai-chat-close");
+        const body = document.getElementById("ai-chat-body");
+        const form = document.getElementById("ai-chat-form");
+        const input = document.getElementById("ai-chat-input");
+
+        const history = [
+          {
+            role: "user",
+            parts: [
+              {
+                text: "Bạn là trợ lý tư vấn thời trang nam, trả lời ngắn gọn, thân thiện, gợi ý phối đồ cụ thể bằng tiếng Việt. Chỉ trả lời về thời trang, phong cách, giày dép, phụ kiện.",
+              },
+            ],
+          },
+          {
+            role: "model",
+            parts: [
+              {
+                text: "Chào bạn! Mình là trợ lý thời trang. Bạn cần tư vấn gì hôm nay?",
+              },
+            ],
+          },
+        ];
+
+        fab.addEventListener("click", () => {
+          chat.classList.toggle("show");
+          if (chat.classList.contains("show")) input.focus();
+        });
+        closeBtn.addEventListener("click", () => chat.classList.remove("show"));
+
+        function addMsg(text, type = "bot") {
+          const div = document.createElement("div");
+          div.className = `ai-msg ai-msg--${type}`;
+          div.textContent = text;
+          body.appendChild(div);
+          body.scrollTop = body.scrollHeight;
+          return div;
+        }
+
+        async function askGemini(userText) {
+          history.push({ role: "user", parts: [{ text: userText }] });
+
+          const res = await fetch(ENDPOINT, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "X-goog-api-key": GEMINI_API_KEY, // ⬅️ THÊM DÒNG NÀY
+            },
+            body: JSON.stringify({ contents: history }),
+          });
+
+          if (!res.ok) {
+            const err = await res.text();
+            throw new Error(`API ${res.status}: ${err}`);
+          }
+
+          const data = await res.json();
+          const reply =
+            data.candidates?.[0]?.content?.parts?.[0]?.text ||
+            "Xin lỗi, mình chưa có câu trả lời.";
+
+          history.push({ role: "model", parts: [{ text: reply }] });
+          return reply;
+        }
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const text = input.value.trim();
+          if (!text) return;
+
+          addMsg(text, "user");
+          input.value = "";
+          const submitBtn = form.querySelector("button");
+          submitBtn.disabled = true;
+
+          const loadingMsg = addMsg("Đang tư vấn...", "bot");
+
+          try {
+            const reply = await askGemini(text);
+            loadingMsg.remove();
+            addMsg(reply, "bot");
+          } catch (err) {
+            loadingMsg.remove();
+            addMsg(`Lỗi: ${err.message}`, "error");
+          } finally {
+            submitBtn.disabled = false;
+            input.focus();
+          }
+        });
+      })();
     </script>
   </body>
 </html>
